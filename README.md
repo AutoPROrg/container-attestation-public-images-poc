@@ -4,9 +4,9 @@ This public repository builds three minimal Linux amd64 OCI images and creates G
 
 | Image | Logical subject name |
 |---|---|
-| API | `ghcr.io/contosodfd/container-attestation-public-images-poc/public-test-api` |
-| Worker | `ghcr.io/contosodfd/container-attestation-public-images-poc/public-test-worker` |
-| Web | `ghcr.io/contosodfd/container-attestation-public-images-poc/public-test-web` |
+| API | `ghcr.io/autoprorg/container-attestation-public-images-poc/public-test-api` |
+| Worker | `ghcr.io/autoprorg/container-attestation-public-images-poc/public-test-worker` |
+| Web | `ghcr.io/autoprorg/container-attestation-public-images-poc/public-test-web` |
 
 The images are not pushed to a registry. The logical names are used as attestation subject names. The attestation subjects are the real OCI manifest SHA-256 values.
 
